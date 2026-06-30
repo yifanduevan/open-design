@@ -1,0 +1,19 @@
+{
+  "candidateId": "1acf1cd1-f59c-42dd-a7f7-2683f5060b93",
+  "projectId": "1ef978ad-47e6-4556-8f61-ba1c1dd54547",
+  "runId": "0cfbb24b-4063-4af1-ab30-cf6c14723a65",
+  "conversationId": "4000a099-b14a-4622-9b1a-ce52f9ce2e8c",
+  "provenance": {
+    "summary": "Detected from brand-spec.md after a successful run.",
+    "detectedAt": 1782858245821
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "brand-spec.md",
+      "label": "brand-spec.md",
+      "size": 2300,
+      "copied": true
+    }
+  ]
+}
